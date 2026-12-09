@@ -1,0 +1,874 @@
+{
+ "camera_note": "azimuth_deg: 0=正面(+Y側), 正=右回り, 距離m, 高さm, 注視点[x,y,z]",
+ "fps": 30,
+ "steps": [
+  {
+   "camera": {
+    "azimuth_deg": 70,
+    "distance": 3.6,
+    "height": 1.7,
+    "look_at": [
+     0,
+     -0.8,
+     0.45
+    ]
+   },
+   "duration_sec": 3.6,
+   "hero": {
+    "bones": {
+     "chest": [
+      -10,
+      0,
+      0
+     ],
+     "foot.L": [
+      30,
+      0,
+      0
+     ],
+     "foot.R": [
+      30,
+      0,
+      0
+     ],
+     "forearm.L": [
+      -70,
+      0,
+      0
+     ],
+     "forearm.R": [
+      -70,
+      0,
+      0
+     ],
+     "head": [
+      -20,
+      0,
+      0
+     ],
+     "shin.L": [
+      -118,
+      0,
+      -24
+     ],
+     "shin.R": [
+      -118,
+      0,
+      24
+     ],
+     "spine": [
+      -8,
+      0,
+      0
+     ],
+     "thigh.L": [
+      98,
+      0,
+      18
+     ],
+     "thigh.R": [
+      98,
+      0,
+      -18
+     ],
+     "upperarm.L": [
+      40,
+      0,
+      15
+     ],
+     "upperarm.R": [
+      40,
+      0,
+      -15
+     ]
+    },
+    "root_loc": [
+     0,
+     -0.12,
+     0.32
+    ],
+    "root_rot": [
+     90,
+     0,
+     0
+    ]
+   },
+   "opponent": {
+    "bones": {
+     "chest": [
+      -10,
+      0,
+      0
+     ],
+     "foot.L": [
+      55,
+      0,
+      0
+     ],
+     "foot.R": [
+      55,
+      0,
+      0
+     ],
+     "forearm.L": [
+      10,
+      0,
+      0
+     ],
+     "forearm.R": [
+      10,
+      0,
+      0
+     ],
+     "head": [
+      -10,
+      0,
+      0
+     ],
+     "shin.L": [
+      -115,
+      0,
+      0
+     ],
+     "shin.R": [
+      -115,
+      0,
+      0
+     ],
+     "spine": [
+      -12,
+      0,
+      0
+     ],
+     "thigh.L": [
+      20,
+      0,
+      6
+     ],
+     "thigh.R": [
+      20,
+      0,
+      -6
+     ],
+     "upperarm.L": [
+      35,
+      0,
+      8
+     ],
+     "upperarm.R": [
+      35,
+      0,
+      -8
+     ]
+    },
+    "root_loc": [
+     0,
+     -0.45,
+     -0.56
+    ],
+    "root_rot": [
+     0,
+     0,
+     180
+    ]
+   },
+   "telop_en": "Closed guard: lock your legs around the waist",
+   "telop_jp": "クローズドガード：脚で相手の腰をロック"
+  },
+  {
+   "camera": {
+    "azimuth_deg": 52,
+    "distance": 3.3,
+    "height": 1.6,
+    "look_at": [
+     0,
+     -0.82,
+     0.5
+    ]
+   },
+   "duration_sec": 3.6,
+   "hero": {
+    "bones": {
+     "chest": [
+      -18,
+      0,
+      8
+     ],
+     "foot.L": [
+      30,
+      0,
+      0
+     ],
+     "foot.R": [
+      30,
+      0,
+      0
+     ],
+     "forearm.L": [
+      -45,
+      0,
+      0
+     ],
+     "forearm.R": [
+      -60,
+      0,
+      0
+     ],
+     "head": [
+      -20,
+      0,
+      0
+     ],
+     "shin.L": [
+      -118,
+      0,
+      -24
+     ],
+     "shin.R": [
+      -118,
+      0,
+      24
+     ],
+     "spine": [
+      -12,
+      0,
+      0
+     ],
+     "thigh.L": [
+      98,
+      0,
+      18
+     ],
+     "thigh.R": [
+      98,
+      0,
+      -18
+     ],
+     "upperarm.L": [
+      85,
+      0,
+      -10
+     ],
+     "upperarm.R": [
+      75,
+      0,
+      25
+     ]
+    },
+    "root_loc": [
+     0,
+     -0.12,
+     0.32
+    ],
+    "root_rot": [
+     90,
+     0,
+     0
+    ]
+   },
+   "opponent": {
+    "bones": {
+     "chest": [
+      -38,
+      0,
+      0
+     ],
+     "foot.L": [
+      55,
+      0,
+      0
+     ],
+     "foot.R": [
+      55,
+      0,
+      0
+     ],
+     "forearm.L": [
+      -50,
+      0,
+      0
+     ],
+     "forearm.R": [
+      -25,
+      0,
+      -30
+     ],
+     "head": [
+      -25,
+      0,
+      0
+     ],
+     "shin.L": [
+      -115,
+      0,
+      0
+     ],
+     "shin.R": [
+      -115,
+      0,
+      0
+     ],
+     "spine": [
+      -25,
+      0,
+      0
+     ],
+     "thigh.L": [
+      20,
+      0,
+      6
+     ],
+     "thigh.R": [
+      20,
+      0,
+      -6
+     ],
+     "upperarm.L": [
+      20,
+      0,
+      20
+     ],
+     "upperarm.R": [
+      75,
+      0,
+      -40
+     ]
+    },
+    "root_loc": [
+     0,
+     -0.5,
+     -0.6100000000000001
+    ],
+    "root_rot": [
+     0,
+     0,
+     180
+    ]
+   },
+   "telop_en": "Break the posture: pull one arm in, drag the head down",
+   "telop_jp": "姿勢を崩す：片腕を内側へ、頭を引き寄せる"
+  },
+  {
+   "camera": {
+    "azimuth_deg": -62,
+    "distance": 3.2,
+    "height": 1.6,
+    "look_at": [
+     0,
+     -0.82,
+     0.5
+    ]
+   },
+   "duration_sec": 3.6,
+   "hero": {
+    "bones": {
+     "chest": [
+      -15,
+      0,
+      10
+     ],
+     "foot.L": [
+      20,
+      0,
+      0
+     ],
+     "foot.R": [
+      30,
+      0,
+      0
+     ],
+     "forearm.L": [
+      -50,
+      0,
+      0
+     ],
+     "forearm.R": [
+      -55,
+      0,
+      0
+     ],
+     "head": [
+      -20,
+      0,
+      0
+     ],
+     "shin.L": [
+      -70,
+      0,
+      10
+     ],
+     "shin.R": [
+      -120,
+      0,
+      -15
+     ],
+     "spine": [
+      -10,
+      0,
+      0
+     ],
+     "thigh.L": [
+      115,
+      0,
+      30
+     ],
+     "thigh.R": [
+      85,
+      0,
+      -15
+     ],
+     "upperarm.L": [
+      90,
+      0,
+      0
+     ],
+     "upperarm.R": [
+      70,
+      0,
+      20
+     ]
+    },
+    "root_loc": [
+     -0.08,
+     -0.08,
+     0.32
+    ],
+    "root_rot": [
+     90,
+     0,
+     -25
+    ]
+   },
+   "opponent": {
+    "bones": {
+     "chest": [
+      -42,
+      0,
+      -8
+     ],
+     "foot.L": [
+      55,
+      0,
+      0
+     ],
+     "foot.R": [
+      55,
+      0,
+      0
+     ],
+     "forearm.L": [
+      -40,
+      0,
+      0
+     ],
+     "forearm.R": [
+      -20,
+      0,
+      -30
+     ],
+     "head": [
+      -30,
+      0,
+      -10
+     ],
+     "shin.L": [
+      -115,
+      0,
+      0
+     ],
+     "shin.R": [
+      -115,
+      0,
+      0
+     ],
+     "spine": [
+      -28,
+      0,
+      0
+     ],
+     "thigh.L": [
+      20,
+      0,
+      6
+     ],
+     "thigh.R": [
+      20,
+      0,
+      -6
+     ],
+     "upperarm.L": [
+      25,
+      0,
+      25
+     ],
+     "upperarm.R": [
+      80,
+      0,
+      -45
+     ]
+    },
+    "root_loc": [
+     0,
+     -0.52,
+     -0.6100000000000001
+    ],
+    "root_rot": [
+     0,
+     0,
+     180
+    ]
+   },
+   "telop_en": "Create the angle: shift your hips, leg over the shoulder",
+   "telop_jp": "角度を作る：腰をずらして脚を肩へ"
+  },
+  {
+   "camera": {
+    "azimuth_deg": 150,
+    "distance": 3.3,
+    "height": 1.7,
+    "look_at": [
+     -0.28,
+     -0.95,
+     0.5
+    ]
+   },
+   "duration_sec": 3.6,
+   "hero": {
+    "bones": {
+     "chest": [
+      -20,
+      0,
+      8
+     ],
+     "foot.L": [
+      35,
+      0,
+      0
+     ],
+     "foot.R": [
+      45,
+      0,
+      0
+     ],
+     "forearm.L": [
+      -70,
+      0,
+      0
+     ],
+     "forearm.R": [
+      -75,
+      0,
+      0
+     ],
+     "head": [
+      -22,
+      0,
+      0
+     ],
+     "shin.L": [
+      -105,
+      0,
+      35
+     ],
+     "shin.R": [
+      -140,
+      0,
+      -40
+     ],
+     "spine": [
+      -12,
+      0,
+      0
+     ],
+     "thigh.L": [
+      118,
+      0,
+      30
+     ],
+     "thigh.R": [
+      104,
+      0,
+      -16
+     ],
+     "upperarm.L": [
+      95,
+      0,
+      -5
+     ],
+     "upperarm.R": [
+      85,
+      0,
+      15
+     ]
+    },
+    "root_loc": [
+     -0.05,
+     -0.02,
+     0.33
+    ],
+    "root_rot": [
+     90,
+     0,
+     -30
+    ]
+   },
+   "opponent": {
+    "bones": {
+     "chest": [
+      -42,
+      0,
+      -10
+     ],
+     "foot.L": [
+      55,
+      0,
+      0
+     ],
+     "foot.R": [
+      55,
+      0,
+      0
+     ],
+     "forearm.L": [
+      -60,
+      0,
+      0
+     ],
+     "forearm.R": [
+      -40,
+      0,
+      -20
+     ],
+     "head": [
+      -30,
+      0,
+      -12
+     ],
+     "shin.L": [
+      -115,
+      0,
+      0
+     ],
+     "shin.R": [
+      -115,
+      0,
+      0
+     ],
+     "spine": [
+      -28,
+      0,
+      0
+     ],
+     "thigh.L": [
+      20,
+      0,
+      6
+     ],
+     "thigh.R": [
+      20,
+      0,
+      -6
+     ],
+     "upperarm.L": [
+      30,
+      0,
+      30
+     ],
+     "upperarm.R": [
+      95,
+      0,
+      -30
+     ]
+    },
+    "root_loc": [
+     0,
+     -0.62,
+     -0.62
+    ],
+    "root_rot": [
+     0,
+     0,
+     180
+    ]
+   },
+   "telop_en": "Lock the triangle: ankle behind the knee",
+   "telop_jp": "三角をロック：足首を膝裏へ"
+  },
+  {
+   "camera": {
+    "azimuth_deg": 125,
+    "distance": 3.3,
+    "height": 1.8,
+    "look_at": [
+     -0.15,
+     -0.95,
+     0.5
+    ]
+   },
+   "duration_sec": 3.6,
+   "hero": {
+    "bones": {
+     "chest": [
+      -25,
+      0,
+      5
+     ],
+     "foot.L": [
+      35,
+      0,
+      0
+     ],
+     "foot.R": [
+      45,
+      0,
+      0
+     ],
+     "forearm.L": [
+      -85,
+      0,
+      0
+     ],
+     "forearm.R": [
+      -85,
+      0,
+      0
+     ],
+     "head": [
+      -22,
+      0,
+      0
+     ],
+     "shin.L": [
+      -98,
+      0,
+      28
+     ],
+     "shin.R": [
+      -145,
+      0,
+      -32
+     ],
+     "spine": [
+      -15,
+      0,
+      0
+     ],
+     "thigh.L": [
+      122,
+      0,
+      22
+     ],
+     "thigh.R": [
+      110,
+      0,
+      -10
+     ],
+     "upperarm.L": [
+      95,
+      0,
+      -5
+     ],
+     "upperarm.R": [
+      85,
+      0,
+      15
+     ]
+    },
+    "root_loc": [
+     -0.05,
+     -0.02,
+     0.33
+    ],
+    "root_rot": [
+     90,
+     0,
+     -32
+    ]
+   },
+   "opponent": {
+    "bones": {
+     "chest": [
+      -46,
+      0,
+      -12
+     ],
+     "foot.L": [
+      55,
+      0,
+      0
+     ],
+     "foot.R": [
+      55,
+      0,
+      0
+     ],
+     "forearm.L": [
+      -70,
+      0,
+      0
+     ],
+     "forearm.R": [
+      -40,
+      0,
+      -20
+     ],
+     "head": [
+      -30,
+      0,
+      -12
+     ],
+     "shin.L": [
+      -115,
+      0,
+      0
+     ],
+     "shin.R": [
+      -115,
+      0,
+      0
+     ],
+     "spine": [
+      -28,
+      0,
+      0
+     ],
+     "thigh.L": [
+      20,
+      0,
+      6
+     ],
+     "thigh.R": [
+      20,
+      0,
+      -6
+     ],
+     "upperarm.L": [
+      65,
+      0,
+      30
+     ],
+     "upperarm.R": [
+      95,
+      0,
+      -30
+     ]
+    },
+    "root_loc": [
+     0,
+     -0.62,
+     -0.62
+    ],
+    "root_rot": [
+     0,
+     0,
+     180
+    ]
+   },
+   "telop_en": "Finish: pull the head down, squeeze the knees",
+   "telop_jp": "締めてフィニッシュ：頭を引き下げ膝を絞る"
+  }
+ ],
+ "technique_en": "Triangle Choke",
+ "technique_jp": "三角絞め",
+ "theme": "dark"
+}
